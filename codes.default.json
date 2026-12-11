@@ -1,0 +1,29 @@
+{
+  "BRPXMR2026": {
+    "max": 1,
+    "name": "BRP 1000 XMR",
+    "reward": {
+      "type": "bike",
+      "id": "atv"
+    },
+    "used": []
+  },
+  "KAWASAKI2026": {
+    "max": 2,
+    "name": "Kawasaki Ninja 300",
+    "reward": {
+      "type": "bike",
+      "id": "n300"
+    },
+    "used": []
+  },
+  "VIVIMUMU": {
+    "max": 1000000,
+    "name": "Бонус",
+    "reward": {
+      "type": "coins",
+      "amount": 100000000
+    },
+    "used": []
+  }
+}
